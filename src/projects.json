@@ -18,6 +18,12 @@
     "thumbnail": "/thumbs/guimenus.png"
   },
   {
+    "title": "ServAns",
+    "description": "A Minecraft server analytics dashboard.",
+    "url": "https://servans.matumaka.com/",
+    "thumbnail": "/thumbs/servans.png"
+  },
+  {
     "title": "NotesGUI",
     "description": "Staff notes plugin with an in-game GUI.",
     "url": "https://github.com/MatuMaKa/NotesGUI",
