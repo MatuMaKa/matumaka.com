@@ -1,2 +1,12 @@
 node_modules
 dist
+
+# Videos are stored in Cloudflare R2
+*.mp4
+*.m4v
+*.mov
+*.webm
+*.mkv
+
+# Other IMPORTANT files & stuff
+.env
