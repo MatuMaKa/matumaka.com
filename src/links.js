@@ -4,5 +4,5 @@ export default [
   { name: 'NameMC', url: 'https://namemc.com/profile/MatuMaKa', Icon: FaCube },
   { name: 'YouTube', url: 'https://youtube.com/@matumaka', Icon: FaYoutube },
   { name: 'GitHub', url: 'https://github.com/MatuMaKa', Icon: FaGithub },
-  { name: 'RYCP', url: 'https://rycp.pro/matu', Icon: FaGlobe }
+  { name: 'StaffCard', url: 'https://matu.staffcard.me', Icon: FaGlobe }
 ]
