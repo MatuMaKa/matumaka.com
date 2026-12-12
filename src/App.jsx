@@ -1,9 +1,8 @@
-import { FaArrowUpRightFromSquare, FaFilm, FaGithub } from 'react-icons/fa6'
+import { FaArrowUpRightFromSquare, FaGithub } from 'react-icons/fa6'
 import projects from './projects.json'
-import videos from './videos.json'
 import links from './links'
 import { scrollTo } from './scroll'
-import { internalLink, normalizePath, usePathname } from './router'
+import { normalizePath, usePathname } from './router'
 import VideoPage from './VideoPage'
 import VideosPage from './VideosPage'
 
@@ -42,7 +41,6 @@ function Home() {
 export default function App() {
   const path = normalizePath(usePathname())
   const match = path.match(/^\/video\/([^/]+)$/)
-  const isVideos = path === '/videos'
   let id = null
   if (match) {
     try {
@@ -56,18 +54,6 @@ export default function App() {
     <>
       <header className="bar">
         <nav aria-label="Links">
-          {videos.length > 0 && (
-            <a
-              href="/videos"
-              onClick={internalLink('/videos')}
-              aria-label="Videos"
-              title="Videos"
-              aria-current={isVideos ? 'page' : undefined}
-            >
-              <FaFilm />
-              <span>Videos</span>
-            </a>
-          )}
           {links.map(({ name, url, Icon }) => (
             <a key={name} href={url} target="_blank" rel="noopener noreferrer" aria-label={name} title={name}>
               <Icon />
@@ -77,7 +63,7 @@ export default function App() {
         </nav>
       </header>
       <main>
-        {id ? <VideoPage id={id} /> : isVideos ? <VideosPage /> : <Home />}
+        {id ? <VideoPage id={id} /> : path === '/videos' ? <VideosPage /> : <Home />}
       </main>
       <footer>
         <p>© 2026 MatuMaKa</p>

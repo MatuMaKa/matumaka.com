@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { FaArrowLeft, FaDownload, FaFilm } from 'react-icons/fa6'
+import { FaArrowLeft, FaFilm } from 'react-icons/fa6'
 import videos from './videos.json'
 import { internalLink } from './router'
 
@@ -39,12 +39,11 @@ export default function VideoPage({ id }) {
         </video>
       </div>
       {failed && (
-        <p className="sub error">The video could not be loaded. The file may have been moved or the release asset deleted.</p>
+        <p className="sub error">The video could not be loaded. The file may have been moved or deleted.</p>
       )}
       <h1>{video.title}</h1>
       {video.description && <p className="sub">{video.description}</p>}
       <div className="meta">
-        <a className="ghost" href={video.src} target="_blank" rel="noopener noreferrer"><FaDownload />Download</a>
         {mb(video.size) && <span>{mb(video.size)}</span>}
         {video.uploadedAt && <span>{video.uploadedAt}</span>}
         <span><FaFilm />{video.id}</span>

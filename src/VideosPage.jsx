@@ -9,7 +9,6 @@ export default function VideosPage() {
 
   return (
     <section className="projects videos-page">
-      <a className="back" href="/" onClick={internalLink('/')}>← Home</a>
       <h2>Videos I've <em>made.</em></h2>
       <p className="sub">Click one to watch.</p>
       {latestFirst.length === 0 ? (
