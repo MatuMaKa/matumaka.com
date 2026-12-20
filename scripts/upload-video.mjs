@@ -166,6 +166,13 @@ function titleFromId(value) {
   return value.replace(/[-_]+/g, ' ').replace(/^\w/, c => c.toUpperCase())
 }
 
+// Local calendar date, so late-evening uploads don't show yesterday's date.
+function localDate() {
+  const now = new Date()
+  const pad = n => String(n).padStart(2, '0')
+  return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`
+}
+
 function sha256File(file) {
   return new Promise((resolve, reject) => {
     const hash = createHash('sha256')
@@ -369,7 +376,7 @@ try {
     mime,
     size: videoHash.size,
     poster: posterUrl,
-    uploadedAt: new Date().toISOString().slice(0, 10),
+    uploadedAt: localDate(),
   }
   for (const key of Object.keys(entry)) if (entry[key] === undefined) delete entry[key]
 
