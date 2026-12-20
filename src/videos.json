@@ -7,5 +7,14 @@
     "size": 655931286,
     "poster": "https://media.matumaka.com/videos/42-lend-esinemine-08f562b49f.jpg",
     "uploadedAt": "2026-12-12"
+  },
+  {
+    "id": "garfield-netanyahu",
+    "title": "Garfield's Netanyahu Video",
+    "src": "https://media.matumaka.com/videos/garfield-netanyahu-fb6365650c.mp4",
+    "mime": "video/mp4",
+    "size": 2238460,
+    "poster": "https://media.matumaka.com/videos/garfield-netanyahu-74a3cb1a0c.jpg",
+    "uploadedAt": "2026-12-21"
   }
 ]
