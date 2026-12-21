@@ -24,6 +24,12 @@
     "thumbnail": "/thumbs/servans.png"
   },
   {
+    "title": "SuperClient",
+    "description": "A client for Minecraft and Roblox soon.",
+    "url": "https://www.superclient.org/",
+    "thumbnail": "/thumbs/superclient.png"
+  },
+  {
     "title": "NotesGUI",
     "description": "Staff notes plugin with an in-game GUI.",
     "url": "https://github.com/MatuMaKa/NotesGUI",
